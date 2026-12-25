@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pyq-042-dipole",
+    "subject": "Physics (042)",
+    "chapter": "Electric Charges & Fields",
+    "year": "CBSE PYQ",
+    "tag": "5M Derivation + Framework",
+    "q": "Derive the electric field at a point on the axial line of an electric dipole and identify the exam-hall pitfall.",
+    "options": [
+      "E = 2kp / (r\u00b2 - a\u00b2)\u00b2 along dipole moment p",
+      "E = kp / r\u00b3 opposite to dipole moment p",
+      "E = 2kp / r\u00b3 perpendicular to the axis",
+      "E = kq / r\u00b2 along the axial line"
+    ],
+    "answerIndex": 0,
+    "framework": [
+      "Define charges (+q, -q), separation 2a, and point P at distance r from the centre.",
+      "Write E\u208a and E\u208b with explicit direction vectors along the axis.",
+      "Combine magnitudes and simplify using (r\u00b2 - a\u00b2)\u00b2 (state r \u226b a approximation for E \u2248 2kp/r\u00b3).",
+      "Box final vector direction + SI units (N/C) and note sign-convention trap."
+    ]
+  }
+]

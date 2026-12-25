@@ -1,0 +1,47 @@
+{
+  "042": {
+    "name": "Physics",
+    "units": [
+      {
+        "id": "u1",
+        "name": "Electrostatics",
+        "w": 1
+      },
+      {
+        "id": "u2",
+        "name": "Current Electricity",
+        "w": 1
+      }
+    ]
+  },
+  "043": {
+    "name": "Chemistry",
+    "units": [
+      {
+        "id": "u1",
+        "name": "Solutions",
+        "w": 1
+      },
+      {
+        "id": "u2",
+        "name": "Electrochemistry",
+        "w": 1
+      }
+    ]
+  },
+  "041": {
+    "name": "Mathematics",
+    "units": [
+      {
+        "id": "u1",
+        "name": "Matrices & Determinants",
+        "w": 1
+      },
+      {
+        "id": "u2",
+        "name": "Integrals",
+        "w": 1
+      }
+    ]
+  }
+}
